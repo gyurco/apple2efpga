@@ -14,10 +14,10 @@
 
 
 
-QUARTUS_VERSION = "7.2"
-DATE = "17:25:25  January 26, 2008"
+QUARTUS_VERSION = "13.1"
+DATE = "21:56  July 17, 2014"
 
 
 # Revisions
 
-PROJECT_REVISION = "DE2_TOP"
+PROJECT_REVISION = "apple2e_SiDi"
